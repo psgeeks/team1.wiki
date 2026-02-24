@@ -6,7 +6,15 @@
 
 그래서 리뷰 Approve를 안했을 때 아주 간단한 대처법을 소개하도록 하겠습니다. 
 
-## 여기를 보세요.
-File changed > add Review > (본문 내용 없이) Approved 체크 > submit Review
+<br /><br />
 
-<img width="1919" height="895" alt="image" src="https://github.com/user-attachments/assets/aea58323-9bcd-4874-828c-d4005b73a489" />
+# 여기를 보세요.
+```markdown
+File changed > Submit Review > (본문 내용 없이) Approved 체크 > Submit Review
+```
+
+<div align="center">
+  <img alt="스크린샷 2026-02-02 오후 10 58 42"
+       src="https://github.com/user-attachments/assets/aea58323-9bcd-4874-828c-d4005b73a489" />
+</div>
+
