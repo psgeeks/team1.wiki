@@ -9,3 +9,4 @@
 ## 여기를 보세요.
 File changed > add Review > (본문 내용 없이) Approved 체크 > submit Review
 
+<img width="1919" height="895" alt="image" src="https://github.com/user-attachments/assets/aea58323-9bcd-4874-828c-d4005b73a489" />
